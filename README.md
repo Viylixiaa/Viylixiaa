@@ -1,6 +1,6 @@
 <img src="./030ac21c407ce3fa72fc7cbfe0d76a3c.jpg" width="100%">
 
-<h2>hey, i'm lovelybuu! ♡</h2>
+<h2>hey, i'm Viylixia! ♡</h2>
 
 <hr>
 
